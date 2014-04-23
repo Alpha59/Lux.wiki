@@ -11,7 +11,7 @@
 * Non-Blocking, need to be able to read many and not block unless writing
 * Needs to be stored in shared memory
 
-## Main Message Passing Server (MMPS) -> Task 2 
+## Main Message Passing Server ([MMPS](https://github.com/PhiladelphiaGameLab/Lux.wiki)) -> Task 2 
 **(2 Days using assumed)**
 
 *Jake*
