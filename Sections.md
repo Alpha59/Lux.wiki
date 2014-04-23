@@ -11,76 +11,35 @@
 * Non-Blocking, need to be able to read many and not block unless writing
 * Needs to be stored in shared memory
 
+#### API
+
 ## Main Message Passing Server ([MMPS](https://github.com/PhiladelphiaGameLab/Lux/wiki/Main-Message-Passing-Server-(MMPS))) -> Task 2 
 **(2 Days using assumed)**
 
 *Jake*
 
-* user connects, verify token/IP from CTT
-	* Access Database and find corresponding Client location
-* Read from initial database the location and the map section
-* Pass location to BGT HashMap to find corresponding thread
-* Send Thread Socket location to client
-	* Client connects to the socket
-
-
-
-			int main(int argc, char *argv[]){
-				Socket socket(port);
-				socket.init();
-				
-				for(i in #BGT){
-					read_Next_Location_Area
-					pthread_create(&BGT);
-					map(BGT_Location, BGT_Port)
-				}
-				forever(){
-					socket.recieve(cli_addr);
-					verify(cli_token);
-					location = cli_location;
-					port = map_Query(cli_location);
-					socket.send(cli_addr, port);
-				}
-			}
-
+#### API
 
 ## Battle Ground Thread ([BGT](https://github.com/PhiladelphiaGameLab/Lux/wiki/Battle-Ground-Thread)) -> Task 3 
 **(7 days)**
 
 *Paul*
 
-* set up area database by cloning base (if needed)
-* Receive user message
-* verify token
-* verify location = location
-	* if not, send them a reconnect warning
-* pass player data into parsing location and updating socket location
-	* update in HashMap location with new cli_socket
-	* delete that clients old HashMap Location?
-* Pipe Messages into the Shout Queue
-* Pipe Messages into the Broadcast Queue that are relevant to everyone
-* update objects in db
-* Pipe Messages into analytics Queue
+#### API
 
 ## [Shout Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Shout-Thread) -> Task 4 
 **(2 days)**
 
 *Jake*
 
-* Read messages from Shout Queue
-* Check message location
-* find sockets from relevant buckets in HMBL
-* Send message to everyone in HML area 
-	* Convert to string first
+#### API
 
 ## [Broadcast Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Broadcast-Thread) -> Task 5 
 **(2 days)**
 
 *Jake*
 
-* Read Messages from Broadcast Queue
-* Send Message to everyone in the HMBL
-	* Convert to string first
+#### API
 
 ## [Chat Server](https://github.com/PhiladelphiaGameLab/Lux/wiki/Chat-Server) -> Task 6 
 **(10 days)**
@@ -93,6 +52,7 @@
 * Messages to HashMap sockets or friends 
 * Send Messages to broadcast and shout threads like above 
 
+#### API
 
 ## [OAuth](https://github.com/PhiladelphiaGameLab/Lux/wiki/OAuth) -> Task 7 
 **(6 days)**
@@ -105,6 +65,7 @@
 * Client sign-ups handled in same API
 * Basic Sign-up form avaliable but connects to server via API 
 
+#### API
 
 # Other Tasks with less priority
 
