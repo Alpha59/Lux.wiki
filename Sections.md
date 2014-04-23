@@ -1,4 +1,4 @@
-## HashMap Location Based (HMBL) -> Task 1 
+## HashMap Location Based ([HMBL](https://github.com/PhiladelphiaGameLab/Lux/wiki/HashMap-Based-Location)) -> Task 1 
 **(5 days using std Map)**
 
 *Mike?*
@@ -11,7 +11,7 @@
 * Non-Blocking, need to be able to read many and not block unless writing
 * Needs to be stored in shared memory
 
-## Main Message Passing Server ([MMPS](https://github.com/PhiladelphiaGameLab/Lux.wiki)) -> Task 2 
+## Main Message Passing Server ([MMPS](https://github.com/PhiladelphiaGameLab/Lux/wiki/Main-Message-Passing-Server-(MMPS))) -> Task 2 
 **(2 Days using assumed)**
 
 *Jake*
@@ -44,7 +44,7 @@
 			}
 
 
-## Battle Ground Thread (BGT) -> Task 3 
+## Battle Ground Thread ([BGT](https://github.com/PhiladelphiaGameLab/Lux/wiki/Battle-Ground-Thread)) -> Task 3 
 **(7 days)**
 
 *Paul*
@@ -62,7 +62,7 @@
 * update objects in db
 * Pipe Messages into analytics Queue
 
-## [Shout Thread](https://github.com/PhiladelphiaGameLab/Lux.wiki) -> Task 4 
+## [Shout Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Shout-Thread) -> Task 4 
 **(2 days)**
 
 *Jake*
@@ -73,7 +73,7 @@
 * Send message to everyone in HML area 
 	* Convert to string first
 
-## Broadcast Thread -> Task 5 
+## [Broadcast Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Broadcast-Thread) -> Task 5 
 **(2 days)**
 
 *Jake*
@@ -82,7 +82,7 @@
 * Send Message to everyone in the HMBL
 	* Convert to string first
 
-## Chat Server -> Task 6 
+## [Chat Server](https://github.com/PhiladelphiaGameLab/Lux/wiki/Chat-Server) -> Task 6 
 **(10 days)**
 
 *Justin*
@@ -94,7 +94,7 @@
 * Send Messages to broadcast and shout threads like above 
 
 
-## AuthO Process with Rest API -> Task 7 
+## [OAuth](https://github.com/PhiladelphiaGameLab/Lux/wiki/OAuth) -> Task 7 
 **(6 days)**
 
 * php accessing a mysql database with named pipe for c++ to read from
