@@ -1,10 +1,10 @@
-## Location Based HashMap -> Task 1 
+## HashMap Location Based (HMBL) -> Task 1 
 **(5 days using std Map)**
 
 *Mike?*
 
 * Build a HashMap that can map location to general Bucket for BGT
-* Within the HashMap, a second query can get you the LBHM for the BGT
+* Within the HashMap, a second query can get you the HMBL for the BGT
 	* Returns a linked list of sockets in the adjacent areas
 * Passing in a socket will erase the previous location of that socket and add new one
 * Delete a single socket without adding a new one when one disconnects
@@ -69,7 +69,7 @@
 
 * Read messages from Shout Queue
 * Check message location
-* find sockets from relevant buckets in HashMap Location
+* find sockets from relevant buckets in HMBL
 * Send message to everyone in HML area 
 	* Convert to string first
 
@@ -79,7 +79,7 @@
 *Jake*
 
 * Read Messages from Broadcast Queue
-* Send Message to everyone in the HashMap Location
+* Send Message to everyone in the HMBL
 	* Convert to string first
 
 ## Chat Server -> Task 6 
