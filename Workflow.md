@@ -1,5 +1,3 @@
-# Workflow
-
 ## Forking 
 
 1. go to https://github.com/PhiladelphiaGameLab/Lux
