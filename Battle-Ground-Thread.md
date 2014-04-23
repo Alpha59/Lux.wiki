@@ -6,12 +6,12 @@
 ### Initialize 
 * Create New HMBL map inside the HMBL Bucket
 * Create New Section in Document Database
-* Spawn Shout Thread
-    * Open a Shout Thread Pipe
-* Spawn Broadcast Thread
-    * Open a Broadcast Thread Pipe
-* Spawn New Connection Thread
-    * Open a New Connection Pipe
+* Open a Shout Thread Pipe
+    * Spawn Shout Thread
+* Open a Broadcast Thread Pipe
+    * Spawn Broadcast Thread
+* Open a New Connection Pipe
+    * Spawn New Connection Thread
 * Open Socket
 
 ### Loop:
