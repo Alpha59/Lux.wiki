@@ -12,6 +12,8 @@
     * Spawn Broadcast Thread
 * Open a New Connection Pipe
     * Spawn New Connection Thread
+        * Send Pipe To Shout Thread
+        * Send Reference to BGT Document DB 
 * Open Socket
 
 ### Loop:
