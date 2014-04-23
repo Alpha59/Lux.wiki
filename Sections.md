@@ -62,7 +62,7 @@
 * update objects in db
 * Pipe Messages into analytics Queue
 
-## Shout Thread -> Task 4 
+## [Shout Thread](https://github.com/PhiladelphiaGameLab/Lux.wiki) -> Task 4 
 **(2 days)**
 
 *Jake*
