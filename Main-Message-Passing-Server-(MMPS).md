@@ -16,3 +16,8 @@
 * Lookup in Document Database the Clients current Location
 * Query HMBL for the appropriate BGT port
 * Send BGT Port to the client socket
+
+
+### fvd5t
+* yjy6hh
+   * y6jc
