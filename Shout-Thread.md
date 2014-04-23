@@ -4,3 +4,6 @@
     * Queries HMBL for the list of sockets in adjacent buckets
     * Convert message to string
     * Uses socket send tool to send message out to all sockets on list
+
+* Contained within the BGT's Class 
+* Query the HMBL specific to it's BGT
