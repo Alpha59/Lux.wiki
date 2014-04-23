@@ -1,4 +1,4 @@
-## HashMap Location Based ([HMBL](https://github.com/PhiladelphiaGameLab/Lux/wiki/HashMap-Based-Location)) -> Task 1 
+## HashMap Based Location ([HMBL](https://github.com/PhiladelphiaGameLab/Lux/wiki/HashMap-Based-Location)) -> Task 1 
 **(5 days using std Map)**
 
 *Mike?*
