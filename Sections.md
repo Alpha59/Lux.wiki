@@ -3,15 +3,16 @@
 
 *Mike?*
 
-* Build a HashMap that can map location to general Bucket for BGT
-* Within the HashMap, a second query can get you the HMBL for the BGT
-	* Returns a linked list of sockets in the adjacent areas
-* Passing in a socket will erase the previous location of that socket and add new one
-* Delete a single socket without adding a new one when one disconnects
-* Non-Blocking, need to be able to read many and not block unless writing
-* Needs to be stored in shared memory
-
 #### API
+
+* Constructor(int Game Type, int Max Buckets) //MMPS
+* Constructor(int[] MapCoordinates, int[] BucketSize) // BGT
+* int addBGT() // MMPS
+* HBML* getBGT(int[] client_location) // get the bucket that a client should go to
+* int updateLocation(cli_addr, int[] client_location) // BGT && New Connection Thread
+* std::list<struct sockaddr_in> getSockets() // Send Updates Thread && MMPS
+* std::list<struct sockaddr_in> getSockets(int[] object_location) // Send Updates Thread
+
 
 ## Main Message Passing Server ([MMPS](https://github.com/PhiladelphiaGameLab/Lux/wiki/Main-Message-Passing-Server-(MMPS))) -> Task 2 
 **(2 Days using assumed)**
