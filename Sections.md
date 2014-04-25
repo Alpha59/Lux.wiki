@@ -58,13 +58,20 @@
 ## [OAuth](https://github.com/PhiladelphiaGameLab/Lux/wiki/OAuth) -> Task 7 
 **(6 days)**
 
-* php accessing a mysql database with named pipe for c++ to read from
-* php generates user token for session after client is verified
-* client reads the returned user token and uses it to connect to the MMPS 
-* c++ process to read from pipe and write to shared mem Hash Table [token, IP, Name]
-	* Client Token Table (CTT)	
-* Client sign-ups handled in same API
-* Basic Sign-up form avaliable but connects to server via API 
+* https://github.com/sirikata/liboauthcpp
+* C++ RESTful API POST requests
+     * Get HTTP request in
+     * check password&username against db (hash password)
+     * return a client token (abstract the hashing) to client
+* Returns a client token from RSA style hash
+* Connects to MySQL db
+
+----------------------------------------
+* Get HTTP request and response (C++)
+* Connecting to a MySQL database (C++)
+* Build outline of Verify class
+    * Make token
+    * Verify Token 
 
 #### API
 
