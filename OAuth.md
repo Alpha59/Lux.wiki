@@ -13,4 +13,4 @@
 
 
 ### OAuth
-(specs)[http://tools.ietf.org/html/rfc6749]
+[specs](http://tools.ietf.org/html/rfc6749)
