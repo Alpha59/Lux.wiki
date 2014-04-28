@@ -90,5 +90,13 @@ https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2
 
 ## Admin Server with stuff
 * Auto-loading of maps and data
-* 
+
 ## Analytics Server
+
+## AI process
+
+## "Interaction process"
+
+* MMPS needs to decide where everything is set-up 
+* Needs to decide which processor to put a process on
+* Needs to launch more processes when necessary 
