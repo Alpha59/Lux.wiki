@@ -66,6 +66,9 @@
 * Returns a client token from RSA style hash
 * Connects to MySQL db
 
+### Banking
+
+https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2
 ----------------------------------------
 * Get HTTP request and response (C++)
 * Connecting to a MySQL database (C++)
