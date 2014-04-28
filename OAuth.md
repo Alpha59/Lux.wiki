@@ -21,3 +21,4 @@
 
 ### OAuth
 [specs](http://tools.ietf.org/html/rfc6749)
+https://developers.google.com/accounts/docs/OAuth2Login
