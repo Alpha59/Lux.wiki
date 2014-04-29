@@ -14,6 +14,8 @@
     * ID token - to verify user identity ([JWT](http://openid.net/specs/draft-jones-json-web-token-07.html))
     * Refresh token - long story I'll tell later
 
+**The ----- could be our own OAuth server**
+
 ### Client Auth Server (what we build)
 * Client passes to Auth Server
     * Access token
@@ -29,7 +31,10 @@
     * Server Secret Password
 * Auth Server passes back to client the new Access Token/end-user ID
 
-**The ----- could be our own OAuth server**
+### Auth Server API
+* json getUser(access_token, id_token);
+    * game access token
+    * game client ID
 
 ### Verify Class
 * static/public
@@ -38,6 +43,10 @@
     * bool AuthenticateAccessToken(Access_Token, end-user_ID, Server_Secret_Password);
     * bool compareCSRF(sessionCSRF, returnedCSRF);
     * string generateCSRF(string ... );
+    * json refreshUser(game access_token, game client_ID);
+        * new game access token
+        * same game client ID
+        * needs to check that passed access token is in current or last time bucket
 
 ### OAuth
 [specs](http://tools.ietf.org/html/rfc6749)
