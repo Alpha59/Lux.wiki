@@ -8,7 +8,7 @@
 * Constructor(int Game Type, int Max Buckets) //MMPS
 * Constructor(int[] MapCoordinates, int[] BucketSize) // BGT
 * int addBGT() // MMPS
-* HBML* getBGT(int[] client_location) // get the bucket that a client should go to
+* sockaddr_in getBGT(json_t EU_document, int match_type) // get the bucket that a client should go to
 * int updateLocation(cli_addr, int[] client_location) // BGT && New Connection Thread
 * std::list<struct sockaddr_in> getSockets() // Send Updates Thread && MMPS
 * std::list<struct sockaddr_in> getSockets(int[] object_location) // Send Updates Thread
