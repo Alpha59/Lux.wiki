@@ -31,7 +31,7 @@
 * Auth Server passes back to client the new Access Token/end-user ID
 
 ### Auth Server API
-* json getUser(access_token, id_token);
+* HTTP: json getUser(access_token, id_token);
     * game access token
     * game client ID
 
