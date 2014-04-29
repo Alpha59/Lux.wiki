@@ -38,7 +38,7 @@
 
 ### Verify Class
 * static/public
-    * bool CreateAccessToken(end-user_ID, Server_Secret_Password);
+    * string CreateAccessToken(end-user_ID, Server_Secret_Password);
     * bool AuthenticateJWT(JWT, Client_API_KEY);
     * bool AuthenticateAccessToken(Access_Token, end-user_ID, Server_Secret_Password);
     * bool compareCSRF(sessionCSRF, returnedCSRF);
