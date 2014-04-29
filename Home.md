@@ -1,4 +1,5 @@
 [Workflow](https://github.com/PhiladelphiaGameLab/Lux/wiki/Workflow)
+[Platform Notes](https://github.com/PhiladelphiaGameLab/Lux/wiki/Brandon's-Platform-notes)
 
 ## HashMap Based Location ([HMBL](https://github.com/PhiladelphiaGameLab/Lux/wiki/HashMap-Based-Location)) -> Task 1 
 **(5 days using std Map)**
