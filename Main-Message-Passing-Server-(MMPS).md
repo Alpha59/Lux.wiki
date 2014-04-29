@@ -1,18 +1,17 @@
-### Parameters
-* Static Port
+### Generate BGTs 
+* Create BGTs and pass to HMBL
+* Clone MongoDB object bases into new collection
+* Write the port of BGT to mongoDB
+* Monitor the number of sockets in HMBL and spawn new BGTs as needed?
 
-### Initialize
-* Open a socket for listening
-* Create analytics Pipe
-* Spawn a group of BGTs and Put them into HMBL Buckets
-    * Pass in analytics pipe
-    * Pass in pointer to HMBL Bucket
-
-### Loop
-* Receive Message from client
-* Parse to JSON
-* Receive UserID/Token from client 
-* Verify UserID/ip matches client's Token (available from OAuth server API)
-* Lookup in Document Database the Clients current Location
-* Query HMBL for the appropriate BGT port
-* Send BGT Port to the client socket
+### HTTP server
+* Receive HTTP request from client
+    * Access Token
+    * End-user ID
+* Parse POST to json_t
+* Verify access Token with verify class
+* Query MongoDB with End User ID return client document
+* Query HMBL for BGT socket & ID
+* Query HMBL to find relevant buckets
+* Query MongoDB for all objects in BGT & relevant Bucket
+* return BGT socket and BGT Objects
