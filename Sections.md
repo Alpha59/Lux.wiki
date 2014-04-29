@@ -21,6 +21,9 @@
 *Jake*
 
 #### API
+* HTTPS server to respond to clients
+* int main(argc, argv[]) 
+    * Any set-up options needed 
 
 ## Battle Ground Thread ([BGT](https://github.com/PhiladelphiaGameLab/Lux/wiki/Battle-Ground-Thread)) -> Task 3 
 **(7 days)**
