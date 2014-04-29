@@ -34,17 +34,13 @@
 
 #### API
 
-## [Shout Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Shout-Thread) -> Task 4 
+## [Send Updates Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Send-Updates-Class) -> Task 4 
 **(2 days)**
 
 *Jake*
 
 #### API
 
-## [Broadcast Thread](https://github.com/PhiladelphiaGameLab/Lux/wiki/Broadcast-Thread) -> Task 5 
-**(2 days)**
-
-*Jake*
 
 #### API
 
