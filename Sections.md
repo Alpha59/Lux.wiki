@@ -58,18 +58,26 @@
 ## [OAuth](https://github.com/PhiladelphiaGameLab/Lux/wiki/OAuth) -> Task 7 
 **(6 days)**
 
-* https://github.com/sirikata/liboauthcpp
-* C++ RESTful API POST requests
-     * Get HTTP request in
-     * check password&username against db (hash password)
-     * return a client token (abstract the hashing) to client
-* Returns a client token from RSA style hash
-* Connects to MySQL db
+#### Auth Server API
+* HTTP: json getUser(access_token, id_token);
+    * game access token
+    * game client ID
+
+#### Verify Class API
+* static/public
+    * string CreateAccessToken(end-user_ID, Server_Secret_Password);
+    * bool AuthenticateJWT(JWT, Client_API_KEY);
+    * bool AuthenticateAccessToken(Access_Token, end-user_ID, Server_Secret_Password);
+    * bool compareCSRF(sessionCSRF, returnedCSRF);
+    * string generateCSRF(string ... );
+    * json refreshUser(game access_token, game client_ID);
+        * new game access token
+        * same game client ID
+        * needs to check that passed access token is in current or last time bucket
 
 ### Banking
 
-https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2
-----------------------------------------
+* https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2
 * Get HTTP request and response (C++)
 * Connecting to a MySQL database (C++)
 * Build outline of Verify class
