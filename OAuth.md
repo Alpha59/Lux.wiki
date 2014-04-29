@@ -1,4 +1,3 @@
-## Process
 ### Client OAuth (all HTTPS)
 * Client begins with "Log-in with -----" button
 * Client then generates a cross-site request forgery (CSRF) token
