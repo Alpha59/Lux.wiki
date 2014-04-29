@@ -16,6 +16,7 @@
 **The ----- could be our own OAuth server**
 
 ### Client Auth Server (what we build)
+* Voldemort DB? or Raik. (key-value store)
 * Client passes to Auth Server
     * Access token
     * ID token (unique ID)
@@ -23,6 +24,7 @@
     * Client API Key
 * Auth server [Authenticates](https://developers.google.com/accounts/docs/OAuth2Login#validatinganidtoken) ID token 
 * Auth Server checks Database for ID Token & returns end-user ID
+    * or creates a new end-user & creates ID
 * Auth Server updates Access Token in Database
 * Auth Server Creates a Unique Access Token from hashing:
     * Time Bucket
