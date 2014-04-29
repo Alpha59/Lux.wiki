@@ -18,6 +18,7 @@
 * Parse to JSON
 * Verify User Token (From message header)
 * Query HMBL to update Location (From message header)
+    * Returns a list of relevant sockets
     * Send Client a reconnect warning if not in proper thread
 * Read Message Scope (From message header)
     * Pipe Messages into the Shout Queue
