@@ -22,6 +22,7 @@
     * ID token (unique ID)
     * Refresh token
     * Client API Key
+* convert POST to json_t
 * Auth server [Authenticates](https://developers.google.com/accounts/docs/OAuth2Login#validatinganidtoken) ID token 
 * Auth Server checks Database for ID Token & returns end-user ID
     * or creates a new end-user & creates ID
