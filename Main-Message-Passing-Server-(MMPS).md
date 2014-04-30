@@ -1,6 +1,6 @@
 ### Generate BGTs 
 * Create BGTs and pass to HMBL
-* Write the port of BGT to mongoDB
+* Clone MongoDB object bases into new collection
 * Monitor the number of sockets in HMBL and spawn new BGTs as needed?
 
 ### HTTP server
