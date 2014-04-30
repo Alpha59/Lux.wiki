@@ -6,10 +6,8 @@
 ### Initialize 
 * Create New HMBL map inside the HMBL Bucket
 * Clone MongoDB object bases into new collection
-* Open a Shout Thread Pipe
-    * Spawn Shout Thread
-* Open a Broadcast Thread Pipe
-    * Spawn Broadcast Thread
+* Open several SUT Pipes
+    * Spawn several SUT
 * Open Socket
 
 ### Loop:
@@ -20,7 +18,5 @@
 * Query HMBL to update Location (From message header)
     * Returns a list of relevant sockets
     * Send Client a reconnect warning if not in proper thread
-* Read Message Scope (From message header)
-    * Pipe Messages into the Shout Queue
-    * Pipe Messages into the Broadcast Queue
-    * Pipe Messages into the Analytics Queue
+* Query HMBL for list of relevant sockets for each object update
+* Pipe Messages into the random SUT pipe
