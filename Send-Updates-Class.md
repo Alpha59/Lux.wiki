@@ -1,10 +1,5 @@
-### Contains 
-* Shout Thread
-* Broadcast Thread
-
 ### Initialize 
-
-* Creates a new sending socket specific to this BGT's Shout Thread
+* Creates a new sending socket specific to this BGT's SUT
 
 ### Loop
 * Read next Message from Pipe
