@@ -4,8 +4,7 @@
 * Pointer to HMBL bucket for BGT
 
 ### Initialize 
-* Create New HMBL map inside the HMBL Bucket
-* Clone MongoDB object bases into new collection
+* Create New HMBL map for thread
 * Open several SUT Pipes
     * Spawn several SUT
 * Open Socket
