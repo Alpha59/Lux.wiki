@@ -11,14 +11,14 @@
 ##### Find BGT class
 * Constructor(int Game Type, int Max Buckets) //MMPS
 * int addBGT() // MMPS
-* sockaddr_in getBGT(json_t EU_document, int match_type) // get the bucket that a client should go to
+* sockaddr_in getBGT(json_t EU_document, int match_type) // MMPS
+* int[] getRelevantBuckets(int[] client_location); // MMPS
 
 ##### HBML (inside BGT)
 * Constructor(int[] MapCoordinates, int[] BucketSize) // BGT
-* int updateLocation(cli_addr, json_t client_document) // BGT && New Connection Thread
-* int[] getRelevantBuckets(int[] client_location);
-* std::list<struct sockaddr_in> getSockets() // Send Updates Thread && MMPS
-* std::list<struct sockaddr_in> getSockets(int[] object_location, int radius) // Send Updates Thread
+* int updateLocation(cli_addr, json_t client_document) // BGT
+* std::list<struct sockaddr_in> getSockets() // BGT
+* std::list<struct sockaddr_in> getSockets(int[] object_location, int radius) // BGT
 
 
 ## Main Message Passing Server ([MMPS](https://github.com/PhiladelphiaGameLab/Lux/wiki/Main-Message-Passing-Server-(MMPS))) -> Task 2 
