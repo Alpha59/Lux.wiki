@@ -19,6 +19,6 @@
 * HMBL Hashing - ? (Mike)
 
 #### Instanceable Classes
-* CGI - 30% (Jake)
+* CGI - 70% (Jake)
 * HMBL - ? (Mike)
 * Socket - 80% (Jake)
