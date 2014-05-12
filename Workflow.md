@@ -4,7 +4,7 @@
 2. Fork the repository under your account
 3. Clone the repository to your local machine
 
-		$ git clone https://github.com/<username>/Lux-1.git
+		$ git clone https://github.com/<username>/Lux.git
 		$ cd Lux-1
 
 4. Enter Username/password
