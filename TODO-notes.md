@@ -22,3 +22,21 @@
 * CGI - 70% (Jake)
 * HMBL - ? (Mike)
 * Socket - 80% (Jake)
+
+
+
+Set thread priorities when they are initialized.
+
+Set CPU affinity for certain threads
+
+Isolate CPU for dedicated processes
+
+http://stackoverflow.com/questions/9072060/one-core-exclusively-for-my-process
+
+Look into hyper threading
+
+http://www.tantalon.com/pete/cppopt/main.htm
+
+http://www.codeofhonor.com/blog/wp-content/uploads/2012/04/Patrick-Wyatt-Writing-reliable-online-game-services.pdf
+
+http://repository.cmu.edu/cgi/viewcontent.cgi?article=2844&context=compsci
