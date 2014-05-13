@@ -24,7 +24,7 @@
 * Socket - 80% (Jake)
 
 
-
+#### Other Stuff that might be good to look at
 Set thread priorities when they are initialized.
 
 Set CPU affinity for certain threads
