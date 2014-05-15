@@ -36,9 +36,17 @@
     * [online](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo)
     * [PuTTY](http://www.putty.org/)
 2. Use the Lux.pem that was distributed via email
-3. Connect through the ip: 54.187.102.63
-4. user name ec2-user
-5. total command: ssh -i [path]/Lux.pem ec2-user@54.187.102.63 (ssh cmd line only)
+3. Connect through the ip: 
+
+		54.187.102.63
+
+4. user name 
+
+		ec2-user
+
+5. total command:
+ 
+		$ ssh -i <path>/Lux.pem ec2-user@54.187.102.63 (ssh cmd line only)
 
 
 6. After connecting, in the home folder- fork your repo (using your name)
