@@ -49,6 +49,9 @@
 
 		$ cd <firstname>
 		$ git fetch; git merge origin/master;
+or 
+		$ cd <firstname>
+		$ latest
 
 8. Then compile and execute as normal (g++) is installed. 
 
