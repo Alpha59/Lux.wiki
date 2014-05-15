@@ -50,6 +50,7 @@
 		$ cd <firstname>
 		$ git fetch; git merge origin/master;
 or 
+
 		$ cd <firstname>
 		$ latest
 
