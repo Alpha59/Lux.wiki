@@ -1,28 +1,30 @@
 # Todo notes
 
 #### CGI Bin
-* Initialize - 90% (Jake)
-* Authorization Server - 20% (Jing)
-* Social Network Server - 1% (Justin)
-* Transaction Server - 1% (Brad) 
+* Initialize - 90% (Jake) - Untested, complete
+* Authorization Server - 30% (Jing) - Untested, incomplete
 
 #### Spawnable Processes
 * Battle Ground Thread - 20% (Paul)
 * BGTSpawner - 1% (Sibi)
-* DBWriter - 90% (Jake)
-* SendUpdate - 90% (Jake)
-* SendNewRelevant - 90% (Jake)
+* DBWriter - 90% (Jake) - 
+* SendUpdate - 90% (Jake) - 
+* SendNewRelevant - 90% (Jake) - 
 
 #### Static Classes
-* Authenticate - 30% (?)
+* Authenticate - 30% (?) - missing some functions
 * FindBGT - 1% (Sibi)
-* HMBL Hashing - ? (Mike)
+* HMBL Hashing - 50% (Mike) - Untested, complete
 
 #### Instanceable Classes
-* CGI - 70% (Jake)
-* HMBL - ? (Mike)
-* Socket - 80% (Jake)
+* CGI - 99% (Jake) - Tested, Complete
+* HMBL - 90% (Mike) - Untested, complete
+* Socket - 90% (Jake) - Untested, complete
 
+
+#### CGI Bin
+* Social Network Server - 1% (Justin) - began
+* Transaction Server - 1% (Brad) - design stage
 
 #### Other Stuff that might be good to look at
 Set thread priorities when they are initialized.
