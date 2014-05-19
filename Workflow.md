@@ -38,7 +38,7 @@
 2. Use the Lux.pem that was distributed via email
 3. Connect through the ip: 
 
-		54.187.102.63
+		54.86.38.36
 
 4. user name 
 
