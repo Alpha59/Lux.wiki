@@ -3,6 +3,7 @@
 1. sudo yum update
 * sudo yum install git
 * sudo yum install boost
+* sudo yum install compat-boost
 * sudo yum install gcc
 * sudo yum install gcc-c++
 * git clone https://github.com/PhiladelphiaGameLab/<repo>.git Main
