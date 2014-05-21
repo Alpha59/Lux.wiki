@@ -37,12 +37,19 @@ or
 
 1. sudo yum update
 * sudo yum install git
-* sudo yum install boost
-* sudo yum install compat-boost
 * sudo yum install gcc
 * sudo yum install gcc-c++
 * git clone https://github.com/PhiladelphiaGameLab/<repo>.git Main
 * git clone https://github.com/<username>/<repo>.git <name>
+
+### Install System Boost
+* cd /usr/local
+* curl -OL http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.gz/download
+* tar -zxvf boost_1_55_0.tar.gz
+* cd boost_1_55_0
+* sudo ./bootstrap.sh
+* sudo ./b2 install (repeat until complete)
+
 
 ### Install Mongo driver (and c++)
 
