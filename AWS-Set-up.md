@@ -36,9 +36,10 @@ or
 ### Setting up Amazon Web Services
 
 1. sudo yum update
-* sudo yum install git
-* sudo yum install gcc
-* sudo yum install gcc-c++
+* sudo yum install git -y
+* sudo yum install gcc -y
+* sudo yum install gcc-c++ -y 
+* sudo yum install cmake -y
 * git clone https://github.com/PhiladelphiaGameLab/<repo>.git Main
 * git clone https://github.com/<username>/<repo>.git <name>
 
@@ -69,3 +70,12 @@ or
 * mkdir -p /data/db
 * /home/ec2-user/mongodb/mongodb-linux-x86_64-2.6.1/bin/mongod --dbpath /home/ec2-user/data/db
 * startMongo
+
+### Install Neo4j
+* curl -OL http://dist.neo4j.org/neo4j-community-2.0.3-unix.tar.gz
+* tar -zxvf  neo4j-community-2.0.3-unix.tar.gz
+
+### Install curlpp
+* git clone https://github.com/datacratic/curlpp.git
+* cd curlpp
+* cmake CMakeLists.txt
