@@ -41,6 +41,7 @@ or
 * sudo yum install gcc-c++ -y 
 * sudo yum install cmake -y
 * sudo yum install lynx -y
+* sudo yum prce-devel -y
 * git clone https://github.com/PhiladelphiaGameLab/<repo>.git Main
 * git clone https://github.com/<username>/<repo>.git <name>
 
