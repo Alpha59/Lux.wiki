@@ -40,6 +40,7 @@ or
 * sudo yum install gcc -y
 * sudo yum install gcc-c++ -y 
 * sudo yum install cmake -y
+* sudo yum install lynx -y
 * git clone https://github.com/PhiladelphiaGameLab/<repo>.git Main
 * git clone https://github.com/<username>/<repo>.git <name>
 
@@ -79,3 +80,25 @@ or
 * git clone https://github.com/datacratic/curlpp.git
 * cd curlpp
 * cmake CMakeLists.txt
+
+### Install/Set-up Apache
+* curl -OL http://www.gtlib.gatech.edu/pub/apache//httpdhttpd-2.4.9.tar.gz
+* gzip -d httpd-2.4.9.tar.gz
+* tar xvf httpd-2.4.9.tar
+* rm -rf httpd-*.tar
+* cd httpd-2.4.9
+* curl -OL http://apache.arvixe.com//apr/apr-1.5.1.tar.gz
+* gzip -d apr-1.5.1.tar.gz
+* tar xvf apr-1.5.1.tar
+* cp apr-1.5.1 ./srclib/apr -r
+* curl -OL http://apache.arvixe.com//apr/apr-util-1.5.3.tar.gz
+* gzip -d apr-util-1.5.3.tar.gz
+* tar xvf apr-util-1.5.3.tar
+* cp apr-util-1.5.3 ./srclib/apr-util -r
+* rm -rf apr-*
+* ./configure
+* make
+* make install
+* vim conf/httpd.conf
+* bin/apachectl -k start
+
