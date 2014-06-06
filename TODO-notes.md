@@ -1,24 +1,27 @@
 # Todo notes
 
 #### CGI Bin
-* Initialize - 90% (Jake) - Untested, complete
-* Authorization Server - 90% (Jing) - Untested, incomplete
+* Initialize (Jake) - not even close 
+* Authorization Server (Jing) - Maybe done?
 
 #### Spawnable Processes
-* Battle Ground Thread - 80% (Paul)
-* BGTSpawner - 1% (Sibi)
-* DBWriter - 90% (Jake) - 
-* SendUpdate - 90% (Jake) - 
-* SendNewRelevant - 90% (Jake) - 
+* Battle Ground Thread (Paul/Sibi) - done
+    * Needs Time stamps
+* BGTSpawner (Paul/Sibi) - done
+* DBWriter (Paul/Sibi) - done
+* SendUpdate (Paul/Sibi) - done
+* SendNewRelevant (Paul/Sibi) - not done
 
 #### Static Classes
-* Authenticate - 90% (?) - missing some functions
-* FindBGT - 50% (Sibi)
+* Authenticate (Jing) - done
+* FindBGT (Paul/Sibi) - done
 
 #### Instanceable Classes
-* CGI - 90% (Ke) - Tested, Complete
-* HMBL - 90% (Jeff) - Untested, complete
-* Socket - 90% (Ke) - Untested, complete
+* CGI (Ke) - done
+* HMBL (Jeff) - done
+* Socket (Ke) - done
+
+
 
 
 #### CGI Bin
