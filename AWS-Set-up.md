@@ -20,6 +20,8 @@
 6. After connecting, in the home folder- fork your repo (using your name)
 
 		$ git clone https://github.com/<username>/Lux.git <firstname>
+		$ git remote add upstream https://github.com/PhiladelphiaGameLab/Lux.git
+		$ git fetch
 
 7. and in order to download latest:
 
