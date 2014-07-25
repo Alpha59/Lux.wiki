@@ -70,9 +70,12 @@ or
 ### Install Mongo
 * curl -O http://downloads.mongodb.org/linux/mongodb-linux-x86_64-2.6.1.tgz
 * tar -zxvf mongodb-linux-x86_64-2.6.1.tgz
-* mkdir -p mongodb
-* cp -R -n mongodb-linux-x86_64-2.6.1/ mongodb
-* mkdir -p /data/db
+* mkdir mongodb
+* sudo mv mongodb-linux-x86_64-2.6.1/ mongodb
+* mkdir data
+* cd data
+* mkdir db
+* cd .. (twice)
 * /home/ec2-user/mongodb/mongodb-linux-x86_64-2.6.1/bin/mongod --dbpath /home/ec2-user/data/db
 * startMongo
 
