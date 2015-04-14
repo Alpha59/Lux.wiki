@@ -1,4 +1,4 @@
-#   structures
+# Database  structures
 
 ## Mongo
 Mongo is a document database that utilizes collections of documents. 

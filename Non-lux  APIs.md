@@ -1,4 +1,4 @@
-#   APIs
+# Non-lux  APIs
 ## Simulated Heavy Traffic Testing
 The Simulated Heavy Traffic Testing is designed to test a site from multiple devices to see how it reacts under heavy load- seeing where the breaking point of users is at which upgrading to a larger instance becomes necessary 
 

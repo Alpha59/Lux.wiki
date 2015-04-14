@@ -1,4 +1,4 @@
-#   Software Development Toolkit
+# lux  Software Development Toolkit
 ## Intro
 
 Lux is focused on creating a more friendly market for start-ups and front-end developers to work in which allows them to be more self-reliant and more focused on developing their technology at their speed. Lux is not just a back-end as a service, but a full suite of products that are integrated into a single package that allows for creation of products, services, and business tools with a strong online presence. Lux is built to be built to grow, every aspect of lux can be easily tied together, while still being treated as a separate entity. This ability to grow and change with it's needs allows lux to be a powerful tool, and  big reason to make open-source a staple in that tool.

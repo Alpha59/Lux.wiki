@@ -1,4 +1,4 @@
-#   Intranet Tool
+# Lux  Intranet Tool
 
 The Lux intranet tool is geared to provide all intranet, business, and other tools that a company should need. The Business development tool is a subset of this. Any employee should be able to go to the intranet tool and perform all business tasks/job tasks that are necessary for the company. 
 

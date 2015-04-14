@@ -1,4 +1,4 @@
-#   XDE
+# Lux  XDE
 
 ## Hardware Design Suite
 The Hardware design suite should be geared towards users to develop hardware, PCBs, and layouts. It is meant for product prototyping from within the lux system, and should include easy access to a variety of tools and services. http://123d.circuits.io/

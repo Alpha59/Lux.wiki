@@ -4,9 +4,11 @@ BEGIN{outfile="Home.md"}
 	$1 = "";i
 	name = $2;
 	$2 = "";
-	outfile = name $0".md";
-    	print "# "$0 >> outfile
-	print $0;
+	if(NR != 1){
+		outfile = name$0".md";
+	}
+    	print "# "name$0 > outfile
+	print name $0;
     }else{
     	print $0 >> outfile
     }

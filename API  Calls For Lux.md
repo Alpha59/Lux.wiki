@@ -1,4 +1,4 @@
-#   Calls For Lux
+# API  Calls For Lux
 ## Asset Management API $_1^0$ [done]
 The Asset Management API allows users to create Assets and store them in a specific Asset Database. This allows access to the Database via the standard commands, which gives users full access to the collections. The Asset Database can be broken down by collections which are defined by the developer. This Database (and set of collections) are the only ones with arbitrary structure defined by the Developer. 
 
