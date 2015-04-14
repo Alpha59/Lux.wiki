@@ -19,6 +19,7 @@
 
 6. After connecting, in the home folder- fork your repo (using your name)
 
+		$ cd /var/www/html/
 		$ git clone https://github.com/<username>/Lux.git <firstname>
 		$ cd <firstname>
 		$ git remote add upstream https://github.com/PhiladelphiaGameLab/Lux.git
@@ -31,7 +32,7 @@
 or 
 
 		$ cd <firstname>
-		$ latest
+		$ git pull
 
 8. Then compile and execute as normal (g++) is installed
 

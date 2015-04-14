@@ -2,8 +2,9 @@
 
 1. go to https://github.com/PhiladelphiaGameLab/Lux
 2. Fork the repository under your account
-3. Clone the repository to your local machine
+3. Clone the repository to your local machine/designated Dev Server
 
+		$ cd /var/www/html/
 		$ git clone https://github.com/<username>/Lux.git
 		$ cd Lux
 

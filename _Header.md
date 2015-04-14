@@ -1,0 +1,1 @@
+The lux team, currently under the Philadelphia Game Lab has worked hard to develop the document below. Some of the features listed may not yet be implemented, however we are working hard to create them. 
