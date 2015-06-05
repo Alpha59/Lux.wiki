@@ -2,7 +2,7 @@
 # Why Build a Webserver
 *by Jake Ailor*
 
-Although available web-servers are more than powerful and feature rich enough to run much of the lux architecture, there are certain elements that cannot be integrated with any sort of consistency into the larger architectures. Although Apache httpd, or nginx (the two most popular open source choices) could be modified to include these features- the modifications would take just as long as starting from scratch. 
+Although available web-servers are more than powerful and feature rich enough to run much of the lux architecture, there are certain elements that cannot be integrated with adequate consistency into the larger architectures. Although Apache httpd, or nginx (the two most popular open source choices) could be modified to include these features- the modifications would take just as long as starting from scratch. 
 
 Primarily, though, the features we will be integrating are not alterations to the HTTP request portion of the architecture, but instead move the focus of the web-server to handling the rest of the lux system. The problems with using httpd come down to the Websockets and Analytics framework. Both of which need to be integrated into lux in order for it to offer value, but currently are implemented as separate processes, connected only via the database. 
 
